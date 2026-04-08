@@ -48,7 +48,7 @@ export const itemsHashStorage: HashStorageItem[] = [
   {
     id: 1,
     input: 'Laptop',
-    hash: '0x1830d85b01ce85ff2473ae654fb25deba707b80d43031249d203181f91218142',
+    hash: '0x1830d85b01ce85ff2473ae654fb25deba707b80d43031249d203181f91218142341',
     timestamp: '2023-01-01',
     status: 'SUCCESS'
   },
